@@ -1,0 +1,10 @@
+[project]
+name = "streaming-orders-pipeline"
+version = "1.0.0"
+description = "Event-time streaming pipeline over synthetic retail order events"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+addopts = "-q"
